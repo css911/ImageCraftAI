@@ -1,7 +1,8 @@
 import logo from './logoSvg.svg'
-
+import navigationBarImage from './projectLogo.svg'
 export const assets = {
-    logo
+    logo,
+    navigationBarImage
 }
 
 export const stepsData = [
